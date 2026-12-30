@@ -1,12 +1,12 @@
 {
-  "pack_version": "1.0.0+0560f4450abb",
+  "pack_version": "1.0.0+12824c9ade82",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
   "pack_format": "parts",
   "files": "Este modpack necesita AleeLauncher 2.9.0 o más nuevo.",
   "parts": {
-    "sha256": "0560f4450abb9a68e03040eed0d01dbd6a4b4fa6b218720883bd3a934dcedd32",
+    "sha256": "12824c9ade82546a10c0470102899b8276209e0f06811ccc1c55e2ee3e39d323",
     "file_count": 1185,
     "mod_count": 236,
     "files": [
@@ -1440,9 +1440,9 @@
       },
       {
         "path": "mods/AleeServerControl-NeoForge-1.21.1-0.65.1-beta.1.jar",
-        "sha256": "c7fae3a398a3646faf5848c9f15a9ece9e666a173b4a044dcd81b766a46c8e46",
-        "size": 12344345,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/099c4a74f9-c7fae3a398a3646f-AleeServerControl-NeoForge-1.21.1-0.65.1-beta.1.jar"
+        "sha256": "3356c718cc82626bd600d6cafd2685bbe21e172fee26031a01b47ee7886bec5d",
+        "size": 12426488,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/099c4a74f9-3356c718cc82626b-AleeServerControl-NeoForge-1.21.1-0.65.1-beta.1.jar"
       },
       {
         "path": "mods/Apotheosis-1.21.1-8.9.0.jar",
