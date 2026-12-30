@@ -1,8 +1,8 @@
 {
-  "version": "2.3.7",
-  "url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.3.7-update.zip",
-  "sha256": "bb782c2927b17c280ccd15acac4b761f54c5c55878e693b9f54813ffd6ebd17e",
-  "exe_url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.3.7.exe",
-  "exe_sha256": "d2dfc22bb865b9b1ead233f51e7cd0e00da23bd96534ab1babc993bbc3963e80",
-  "notes": "v2.3.7: preparación de Java basada en versión de Minecraft y bytecode de mods."
+  "version": "2.8.0",
+  "url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.8.0-update.zip",
+  "sha256": "02abeb9ba02deec4e2ce49be7e3841e2068ce9f8dd2d3d70f422ae9302b806f7",
+  "exe_url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.8.0.exe",
+  "exe_sha256": "60cac4a00d35e2b8539f3ed4ebf9e746158bf6c53ddd872d57fc8ea21c51f241",
+  "notes": "v2.8.0: Modpacks, versiones y mensajes de amigos llegan en segundos."
 }
