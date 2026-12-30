@@ -1,8 +1,8 @@
 {
-  "version": "2.9.0",
-  "url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.9.0-update.zip",
-  "sha256": "89db741754208904a6de4b7a153188cb8f3889381e56f981abeffec14c299d2c",
-  "exe_url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.9.0.exe",
-  "exe_sha256": "572187096464e5e6652d37f2eb3092a6c507e8f816298cf1938816025b86dc1f",
-  "notes": "v2.9.0: Descargas mas rapidas, nueva pantalla de carga y modpacks que bajan solo lo que cambio."
+  "version": "2.10.0",
+  "url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.10.0-update.zip",
+  "sha256": "c8f29974f43c6a2a60300c59428d766cc9b1eeb45925feed6d818e21004d94d2",
+  "exe_url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.10.0.exe",
+  "exe_sha256": "cc4c3412bb5e8e66907bfa0a6993fb24c57fdab32f976374335933a5c19e413e",
+  "notes": "v2.10.0: Imagenes, archivos y emojis en el chat, 18 fondos nuevos y fondos propios."
 }
