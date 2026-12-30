@@ -1,20 +1,20 @@
 {
-  "pack_version": "1.0.0+d0ed323fe8c0",
+  "pack_version": "1.0.0+a7e1ee47f454",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.269",
   "pack_format": "parts",
   "files": "Este modpack necesita AleeLauncher 2.9.0 o más nuevo.",
   "parts": {
-    "sha256": "d0ed323fe8c06ccd75d769a36e7989036d8cdd17be7a710ac6582dc889d7dfb0",
-    "file_count": 72,
-    "mod_count": 4,
+    "sha256": "a7e1ee47f454c8edad2445edbf43da512b055b69feb53e592e528725c25a3449",
+    "file_count": 73,
+    "mod_count": 5,
     "files": [
       {
         "path": "mods/AleeServerControl-NeoForge-1.21.1-0.65.1-beta.1.jar",
-        "sha256": "a40fde049ffdafb47d2ed743dd6a0af1865fa512838e82182079898e74091a83",
-        "size": 12648330,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/099c4a74f9-a40fde049ffdafb4-AleeServerControl-NeoForge-1.21.1-0.65.1-beta.1.jar"
+        "sha256": "b6d5600fff5a19dfc5f9ed8330c4843c8d04339fc71dbdc1b6d144a0b42f1272",
+        "size": 12652354,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/099c4a74f9-b6d5600fff5a19df-AleeServerControl-NeoForge-1.21.1-0.65.1-beta.1.jar"
       },
       {
         "path": "mods/curios-neoforge-9.6.1-1.21.1.jar",
@@ -33,6 +33,12 @@
         "sha256": "142ffefe15bae72624a36498fa6b981a46c8c8fdbd9b69afffdcc5ac537fe462",
         "size": 28135217,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/9e24f825ca-142ffefe15bae726-minevegas-casino-neoforge-1.21.1-1.1.4.jar"
+      },
+      {
+        "path": "mods/tombstone-neoforge-1.21.1-9.5.6.jar",
+        "sha256": "520e2a3cb5fb8001da20a23aaf39a7fd8fd937af962c2b43c55460099e30b23b",
+        "size": 2520705,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/f044248420-520e2a3cb5fb8001-tombstone-neoforge-1.21.1-9.5.6.jar"
       }
     ],
     "bundles": [
