@@ -1,8 +1,8 @@
 {
-  "version": "2.11.0",
-  "url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.11.0-update.zip",
-  "sha256": "df9ef282a52d24d1231208bfde14561e4989abfb7f2dfeeb3ee8e4edd26a6c64",
-  "exe_url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.11.0.exe",
-  "exe_sha256": "875b4572dc9d13c211bee6d6fe85f053c20446c830c72933912ce62fe612d1d7",
-  "notes": "v2.11.0: Personajes del grupo en la pantalla de carga."
+  "version": "2.11.1",
+  "url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.11.1-update.zip",
+  "sha256": "a9d406d936ccc1682e5e5ad25c42b08bb30cba3d05a83f3fe6c9431de55943bd",
+  "exe_url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.11.1.exe",
+  "exe_sha256": "c877570580e62e037f32563af9957965489e5f2196487feb0cd6acecff5e508c",
+  "notes": "v2.11.1: Personajes en la pantalla de carga y arreglo del contador de partidas."
 }
