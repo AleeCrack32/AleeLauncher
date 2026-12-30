@@ -1,8 +1,8 @@
 {
-  "version": "2.8.0",
-  "url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.8.0-update.zip",
-  "sha256": "02abeb9ba02deec4e2ce49be7e3841e2068ce9f8dd2d3d70f422ae9302b806f7",
-  "exe_url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.8.0.exe",
-  "exe_sha256": "60cac4a00d35e2b8539f3ed4ebf9e746158bf6c53ddd872d57fc8ea21c51f241",
-  "notes": "v2.8.0: Modpacks, versiones y mensajes de amigos llegan en segundos."
+  "version": "2.9.0",
+  "url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.9.0-update.zip",
+  "sha256": "89db741754208904a6de4b7a153188cb8f3889381e56f981abeffec14c299d2c",
+  "exe_url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.9.0.exe",
+  "exe_sha256": "572187096464e5e6652d37f2eb3092a6c507e8f816298cf1938816025b86dc1f",
+  "notes": "v2.9.0: Descargas mas rapidas, nueva pantalla de carga y modpacks que bajan solo lo que cambio."
 }
