@@ -1,16 +1,16 @@
 {
-  "pack_version": "1.0.0+b2ce4f52edb8",
+  "pack_version": "1.0.0+fe5f6788339d",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.269",
   "pack_format": "zip",
   "archive": {
-    "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-b2ce4f52edb82b97/8ebdc2c5f5-b2ce4f52edb82b97-full-modpack.zip",
-    "sha256": "b2ce4f52edb82b973c99f7c63a5d945486294655eea0920fe53c74dc64c6127a",
-    "size": 11958072,
+    "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-fe5f6788339dc545/8ebdc2c5f5-fe5f6788339dc545-full-modpack.zip",
+    "sha256": "fe5f6788339dc5458b9630aa6e4c427fb0d883dfeda9fff6e18d898cee9fd1a9",
+    "size": 12575650,
     "format": "zip",
-    "file_count": 69,
-    "mod_count": 1
+    "file_count": 70,
+    "mod_count": 2
   },
   "files": []
 }
