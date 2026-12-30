@@ -1,16 +1,16 @@
 {
-  "pack_version": "1.0.0+1cb2057cd1ab",
+  "pack_version": "1.0.0+20c1853e2d81",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
   "pack_format": "zip",
   "archive": {
-    "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-1cb2057cd1ab33ce/8ebdc2c5f5-1cb2057cd1ab33ce-full-modpack.zip",
-    "sha256": "1cb2057cd1ab33ce34589eea4c9d8a317cc75789d0b2c69722b376b445d57c4e",
-    "size": 394205132,
+    "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-20c1853e2d81159e/8ebdc2c5f5-20c1853e2d81159e-full-modpack.zip",
+    "sha256": "20c1853e2d81159e08b9f43f86214c76627a2df451844b8b6d6922d4aa6ec691",
+    "size": 663762899,
     "format": "zip",
-    "file_count": 872,
-    "mod_count": 158
+    "file_count": 943,
+    "mod_count": 236
   },
   "files": []
 }
