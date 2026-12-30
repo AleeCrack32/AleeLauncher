@@ -1,8 +1,8 @@
 {
-  "version": "2.11.1",
-  "url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.11.1-update.zip",
-  "sha256": "a9d406d936ccc1682e5e5ad25c42b08bb30cba3d05a83f3fe6c9431de55943bd",
-  "exe_url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.11.1.exe",
-  "exe_sha256": "c877570580e62e037f32563af9957965489e5f2196487feb0cd6acecff5e508c",
-  "notes": "v2.11.1: Personajes en la pantalla de carga y arreglo del contador de partidas."
+  "version": "2.12.0",
+  "url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.12.0-update.zip",
+  "sha256": "f72e9d7c9f625e105feb58e60efb7492140dab06cf057631554b78ea5d13564b",
+  "exe_url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.12.0.exe",
+  "exe_sha256": "322263d9a7aceed176e99659f726793ccc5f82b8868831ae95b6b310c7215995",
+  "notes": "v2.12.0: Música de fondo, ventanas que ya no se esconden y chats que conservan lo que no mandaste."
 }
