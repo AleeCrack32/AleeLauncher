@@ -1,8 +1,8 @@
 {
-  "version": "2.13.0",
-  "url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.13.0-update.zip",
-  "sha256": "4d001e5512746a2c6efb2627ae7501fb27e428a0e49d6b0c449c9d7f2e9c5957",
-  "exe_url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.13.0.exe",
-  "exe_sha256": "c87242b366883fa2b4341b9eda31c407348625ac444a814f0d7bb370c5ee5226",
-  "notes": "v2.13.0: El administrador puede editar varios modpacks mientras otro se publica."
+  "version": "2.14.0",
+  "url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.14.0-update.zip",
+  "sha256": "15ba36e96d56de09d734a4b468681c6c868d1011e67fa970a09437c2948353fc",
+  "exe_url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.14.0.exe",
+  "exe_sha256": "e1f8b7cb803c372b8349992addd56e8fa43fdf510f2e890eb216aafbdb0e4d92",
+  "notes": "v2.14.0: El panel de administración muestra solo qué archivos cambiaron y falta publicar."
 }
