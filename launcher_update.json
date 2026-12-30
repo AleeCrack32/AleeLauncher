@@ -1,8 +1,8 @@
 {
-  "version": "2.10.0",
-  "url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.10.0-update.zip",
-  "sha256": "c8f29974f43c6a2a60300c59428d766cc9b1eeb45925feed6d818e21004d94d2",
-  "exe_url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.10.0.exe",
-  "exe_sha256": "cc4c3412bb5e8e66907bfa0a6993fb24c57fdab32f976374335933a5c19e413e",
-  "notes": "v2.10.0: Imagenes, archivos y emojis en el chat, 18 fondos nuevos y fondos propios."
+  "version": "2.11.0",
+  "url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.11.0-update.zip",
+  "sha256": "df9ef282a52d24d1231208bfde14561e4989abfb7f2dfeeb3ee8e4edd26a6c64",
+  "exe_url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.11.0.exe",
+  "exe_sha256": "875b4572dc9d13c211bee6d6fe85f053c20446c830c72933912ce62fe612d1d7",
+  "notes": "v2.11.0: Personajes del grupo en la pantalla de carga."
 }
