@@ -1,8 +1,8 @@
 {
-  "version": "2.14.0",
-  "url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.14.0-update.zip",
-  "sha256": "15ba36e96d56de09d734a4b468681c6c868d1011e67fa970a09437c2948353fc",
-  "exe_url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.14.0.exe",
-  "exe_sha256": "e1f8b7cb803c372b8349992addd56e8fa43fdf510f2e890eb216aafbdb0e4d92",
-  "notes": "v2.14.0: El panel de administración muestra solo qué archivos cambiaron y falta publicar."
+  "version": "2.15.0",
+  "url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.15.0-update.zip",
+  "sha256": "3c17358de5d2c7230d47727c0e2a5126dfc99df58e71da92a337526a99e895e0",
+  "exe_url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.15.0.exe",
+  "exe_sha256": "676ca7b3aa133af4eacd877865de7f5e1d51234029acdf6ba900a99bbc442bc9",
+  "notes": "v2.15.0: Tu personaje en 3D, con colección de skins, capas e historial."
 }
