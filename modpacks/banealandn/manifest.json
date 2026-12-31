@@ -1,14 +1,14 @@
 {
-  "pack_version": "1.0.0+12824c9ade82",
+  "pack_version": "1.0.0+27cfb10b8ae5",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
   "pack_format": "parts",
   "files": "Este modpack necesita AleeLauncher 2.9.0 o más nuevo.",
   "parts": {
-    "sha256": "12824c9ade82546a10c0470102899b8276209e0f06811ccc1c55e2ee3e39d323",
-    "file_count": 1185,
-    "mod_count": 236,
+    "sha256": "27cfb10b8ae51296c6b54bee80a9132a73c583cf00f0a833bf09ad21d0807187",
+    "file_count": 1206,
+    "mod_count": 237,
     "files": [
       {
         "path": ".sable/natives/ale-assets-ss_yb0e6/099c4a74f9-c7fae3a398a3646f-AleeServerControl-NeoForge-1.21.1-0.65.1-beta.1.jar",
@@ -1397,6 +1397,18 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/d5eb01fe59-51a06dc79fcb77de-sable_rapier_x86_64_windows.dll"
       },
       {
+        "path": "config/fancymenu/assets/ale_carga.fma",
+        "sha256": "0b245396051746c777452d1ff53d85dba1c14770df1b5ac8bb50dce5a4d557a5",
+        "size": 39580046,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/6072be58c7-0b245396051746c7-ale_carga.fma"
+      },
+      {
+        "path": "config/fancymenu/assets/ale_menu_escena.png",
+        "sha256": "8c215f3a488afd1aed48040856739b7f7c1b0035a7f84ab3f14ad3c7d0ca4dab",
+        "size": 2309874,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/5c2a26271a-8c215f3a488afd1a-ale_menu_escena.png"
+      },
+      {
         "path": "config/fancymenu/assets/imagencinco.png",
         "sha256": "0b1748b1dd01cebae9ce644e7c7f3706bae68a7602b2bc261fb7920fe3b6dc58",
         "size": 2476488,
@@ -1767,6 +1779,12 @@
         "sha256": "f5cceae8395e7c15275c8c8cddecf52beb225be6a818b0be88aa43160d9305fa",
         "size": 81434,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/34d66bd4b6-f5cceae8395e7c15-distraction_free_recipes-neoforge-1.2.2-1.21.1.jar"
+      },
+      {
+        "path": "mods/drippyloadingscreen_neoforge_3.2.1_MC_1.21.1.jar",
+        "sha256": "5aaeb63414a6d4442b4dee2ae827947987e9331bd1d65bc7736672e10d629ef2",
+        "size": 281063,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/52e038c586-5aaeb63414a6d444-drippyloadingscreen_neoforge_3.2.1_MC_1.21.1.jar"
       },
       {
         "path": "mods/DungeonsArise-1.21.1-2.1.68-release.jar",
@@ -2862,10 +2880,10 @@
       },
       {
         "folder": "config",
-        "sha256": "87324123b7c769fabe65076c3b943ad3fae095ded5ba6ca98796e5df3c05220b",
-        "size": 3295394,
-        "files": 312,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/2685857768-87324123b7c769fa-carpeta.zip"
+        "sha256": "ae87b3f749840c37f95e90eb13ad0aee3c38bfe01f79174bc1deda4bd4f41ff8",
+        "size": 4248018,
+        "files": 330,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/2685857768-ae87b3f749840c37-carpeta.zip"
       },
       {
         "folder": "create_radar_debug",
