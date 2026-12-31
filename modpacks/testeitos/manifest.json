@@ -1,14 +1,14 @@
 {
-  "pack_version": "1.0.0+2b70aa22ed6e",
+  "pack_version": "1.0.0+c118d41d7769",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.269",
   "pack_format": "parts",
   "files": "Este modpack necesita AleeLauncher 2.9.0 o más nuevo.",
   "parts": {
-    "sha256": "2b70aa22ed6e425c81c659f878dd840da0550811be29580b43f58668bc09cb48",
-    "file_count": 98,
-    "mod_count": 9,
+    "sha256": "c118d41d776914a1175cc323741360b2e5bed0b4f0829e7411e93053f99fa090",
+    "file_count": 101,
+    "mod_count": 12,
     "files": [
       {
         "path": "config/fancymenu/assets/ale_carga.fma",
@@ -24,9 +24,9 @@
       },
       {
         "path": "mods/AleeServerControl-NeoForge-1.21.1-0.65.1-beta.1.jar",
-        "sha256": "b6d5600fff5a19dfc5f9ed8330c4843c8d04339fc71dbdc1b6d144a0b42f1272",
-        "size": 12652354,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/099c4a74f9-b6d5600fff5a19df-AleeServerControl-NeoForge-1.21.1-0.65.1-beta.1.jar"
+        "sha256": "c4a58a7a85b516b6457a658ec4980ff1f44e77dbc7213c9056493694d80c79ea",
+        "size": 12821606,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/099c4a74f9-c4a58a7a85b516b6-AleeServerControl-NeoForge-1.21.1-0.65.1-beta.1.jar"
       },
       {
         "path": "mods/curios-neoforge-9.6.1-1.21.1.jar",
@@ -53,6 +53,12 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/dd601b8528-1035acdd7d791c18-gachaaddiction-1.1.4.jar"
       },
       {
+        "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+        "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314",
+        "size": 2540723,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/abb7f9f604-60d5f8bf52f25e99-iris-neoforge-1.8.14-beta.1_mc1.21.1.jar"
+      },
+      {
         "path": "mods/konkrete_neoforge_1.9.9_MC_1.21.jar",
         "sha256": "791c5538751dd3015ef3a2ce92d98719e1a28a48ebbd817b78506771256654cd",
         "size": 618842,
@@ -71,10 +77,22 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/9e24f825ca-142ffefe15bae726-minevegas-casino-neoforge-1.21.1-1.1.4.jar"
       },
       {
+        "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
+        "sha256": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d",
+        "size": 1292934,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/ec031a8b62-575d187b15328d7b-sodium-neoforge-0.8.13_mc1.21.1.jar"
+      },
+      {
         "path": "mods/tombstone-neoforge-1.21.1-9.5.6.jar",
         "sha256": "520e2a3cb5fb8001da20a23aaf39a7fd8fd937af962c2b43c55460099e30b23b",
         "size": 2520705,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/f044248420-520e2a3cb5fb8001-tombstone-neoforge-1.21.1-9.5.6.jar"
+      },
+      {
+        "path": "mods/voicechat-neoforge-1.21.1-2.6.22.jar",
+        "sha256": "63116a4d21bd57221482d971dd85822f7c723c210b60411670cdb0aa26873cac",
+        "size": 4918442,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/e97ccf864e-63116a4d21bd5722-voicechat-neoforge-1.21.1-2.6.22.jar"
       }
     ],
     "bundles": [
