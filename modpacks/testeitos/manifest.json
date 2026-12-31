@@ -1,20 +1,20 @@
 {
-  "pack_version": "1.0.0+bd1698547ae3",
+  "pack_version": "1.0.0+14a078d887df",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.269",
   "pack_format": "parts",
   "files": "Este modpack necesita AleeLauncher 2.9.0 o más nuevo.",
   "parts": {
-    "sha256": "bd1698547ae334698738a09ffc433ffc2036c91d726d74016085ecec6b779de7",
+    "sha256": "14a078d887dfdf8d359ab18fb767332173820b52e1476b0b8b3b915592357ae7",
     "file_count": 105,
     "mod_count": 13,
     "files": [
       {
         "path": "config/fancymenu/assets/ale_carga.fma",
-        "sha256": "0b245396051746c777452d1ff53d85dba1c14770df1b5ac8bb50dce5a4d557a5",
-        "size": 39580046,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/6072be58c7-0b245396051746c7-ale_carga.fma"
+        "sha256": "d9aa511622cca6c818d6730426cc583afa12a249c7e078a3012f542c26614e4c",
+        "size": 44797845,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/6072be58c7-d9aa511622cca6c8-ale_carga.fma"
       },
       {
         "path": "config/fancymenu/assets/ale_inicio_logo.png",
@@ -110,10 +110,10 @@
     "bundles": [
       {
         "folder": "config",
-        "sha256": "df26d2d1a5ab109ee799e5b83b861838d30f3fd20badc7e9659c3200a5e5545c",
-        "size": 1236541,
+        "sha256": "cff58f07cd8b76ffc2f8c9b2b9813cdb8eec65cefbd1d8cf00334d4d4690d187",
+        "size": 1236540,
         "files": 89,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/2685857768-df26d2d1a5ab109e-carpeta.zip"
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/2685857768-cff58f07cd8b76ff-carpeta.zip"
       }
     ]
   }
