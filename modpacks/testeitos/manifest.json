@@ -1,15 +1,27 @@
 {
-  "pack_version": "1.0.0+a7e1ee47f454",
+  "pack_version": "1.0.0+2b70aa22ed6e",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.269",
   "pack_format": "parts",
   "files": "Este modpack necesita AleeLauncher 2.9.0 o más nuevo.",
   "parts": {
-    "sha256": "a7e1ee47f454c8edad2445edbf43da512b055b69feb53e592e528725c25a3449",
-    "file_count": 73,
-    "mod_count": 5,
+    "sha256": "2b70aa22ed6e425c81c659f878dd840da0550811be29580b43f58668bc09cb48",
+    "file_count": 98,
+    "mod_count": 9,
     "files": [
+      {
+        "path": "config/fancymenu/assets/ale_carga.fma",
+        "sha256": "0b245396051746c777452d1ff53d85dba1c14770df1b5ac8bb50dce5a4d557a5",
+        "size": 39580046,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/6072be58c7-0b245396051746c7-ale_carga.fma"
+      },
+      {
+        "path": "config/fancymenu/assets/ale_menu_escena.png",
+        "sha256": "8c215f3a488afd1aed48040856739b7f7c1b0035a7f84ab3f14ad3c7d0ca4dab",
+        "size": 2309874,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/5c2a26271a-8c215f3a488afd1a-ale_menu_escena.png"
+      },
       {
         "path": "mods/AleeServerControl-NeoForge-1.21.1-0.65.1-beta.1.jar",
         "sha256": "b6d5600fff5a19dfc5f9ed8330c4843c8d04339fc71dbdc1b6d144a0b42f1272",
@@ -23,10 +35,34 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/b52d117b04-84188457b9ef22e7-curios-neoforge-9.6.1-1.21.1.jar"
       },
       {
+        "path": "mods/drippyloadingscreen_neoforge_3.2.1_MC_1.21.1.jar",
+        "sha256": "5aaeb63414a6d4442b4dee2ae827947987e9331bd1d65bc7736672e10d629ef2",
+        "size": 281063,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/52e038c586-5aaeb63414a6d444-drippyloadingscreen_neoforge_3.2.1_MC_1.21.1.jar"
+      },
+      {
+        "path": "mods/fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
+        "sha256": "4f700ca20bbdac4d715ad0070addec1e2b6b1da386f59eabd8f101ca414697b1",
+        "size": 37876692,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/20517da672-4f700ca20bbdac4d-fancymenu_neoforge_3.11.2_MC_1.21.1.jar"
+      },
+      {
         "path": "mods/gachaaddiction-1.1.4.jar",
         "sha256": "1035acdd7d791c188485b6d2afba30de8e4436daf3d688751d07151949a70986",
         "size": 1577084,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/dd601b8528-1035acdd7d791c18-gachaaddiction-1.1.4.jar"
+      },
+      {
+        "path": "mods/konkrete_neoforge_1.9.9_MC_1.21.jar",
+        "sha256": "791c5538751dd3015ef3a2ce92d98719e1a28a48ebbd817b78506771256654cd",
+        "size": 618842,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/6087f8842e-791c5538751dd301-konkrete_neoforge_1.9.9_MC_1.21.jar"
+      },
+      {
+        "path": "mods/melody_neoforge_1.0.10_MC_1.21.jar",
+        "sha256": "6b973a4564703c531fc0eae09db08b07a38091e0a743c687b8d2049457e84871",
+        "size": 36096,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/2bbe078fc0-6b973a4564703c53-melody_neoforge_1.0.10_MC_1.21.jar"
       },
       {
         "path": "mods/minevegas-casino-neoforge-1.21.1-1.1.4.jar",
@@ -44,10 +80,10 @@
     "bundles": [
       {
         "folder": "config",
-        "sha256": "76b5997d98f4ab3780d95f3ad5c2dc1c4e2e00f528983b3ac915970783c93ccd",
-        "size": 176076,
-        "files": 68,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/2685857768-76b5997d98f4ab37-carpeta.zip"
+        "sha256": "1facfd417641fe5c6475f98f135746ac49d621043da9ee3b0a3b161a34e49516",
+        "size": 1129109,
+        "files": 87,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/2685857768-1facfd417641fe5c-carpeta.zip"
       }
     ]
   }
