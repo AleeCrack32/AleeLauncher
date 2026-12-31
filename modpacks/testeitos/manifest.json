@@ -1,20 +1,26 @@
 {
-  "pack_version": "1.0.0+c118d41d7769",
+  "pack_version": "1.0.0+2749a1f8a329",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.269",
   "pack_format": "parts",
   "files": "Este modpack necesita AleeLauncher 2.9.0 o más nuevo.",
   "parts": {
-    "sha256": "c118d41d776914a1175cc323741360b2e5bed0b4f0829e7411e93053f99fa090",
-    "file_count": 101,
-    "mod_count": 12,
+    "sha256": "2749a1f8a3295191b3a10c3cae8df6ce145658334249058ef55d4f58b19aebe7",
+    "file_count": 105,
+    "mod_count": 13,
     "files": [
       {
         "path": "config/fancymenu/assets/ale_carga.fma",
         "sha256": "0b245396051746c777452d1ff53d85dba1c14770df1b5ac8bb50dce5a4d557a5",
         "size": 39580046,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/6072be58c7-0b245396051746c7-ale_carga.fma"
+      },
+      {
+        "path": "config/fancymenu/assets/ale_inicio_logo.png",
+        "sha256": "cc33d405db92f8458126f41e25a71663249e5edab2739bc20d1f5535a34f4ce0",
+        "size": 1386820,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/56c580b3e9-cc33d405db92f845-ale_inicio_logo.png"
       },
       {
         "path": "config/fancymenu/assets/ale_menu_escena.png",
@@ -33,6 +39,12 @@
         "sha256": "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b",
         "size": 411934,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/b52d117b04-84188457b9ef22e7-curios-neoforge-9.6.1-1.21.1.jar"
+      },
+      {
+        "path": "mods/drippyloadingscreen-earlywindow_neoforge_3.2.1_MC_1.21.1.jar",
+        "sha256": "0af2e3fc29755b4b1e1d1ba53afa0b6a0c2f8ba1e1fb8e03da2046b67d74b5d6",
+        "size": 250997,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/736d1891a3-0af2e3fc29755b4b-drippyloadingscreen-earlywindow_neoforge_3.2.1_MC_1.21.1.jar"
       },
       {
         "path": "mods/drippyloadingscreen_neoforge_3.2.1_MC_1.21.1.jar",
@@ -98,10 +110,10 @@
     "bundles": [
       {
         "folder": "config",
-        "sha256": "1facfd417641fe5c6475f98f135746ac49d621043da9ee3b0a3b161a34e49516",
-        "size": 1129109,
-        "files": 87,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/2685857768-1facfd417641fe5c-carpeta.zip"
+        "sha256": "df26d2d1a5ab109ee799e5b83b861838d30f3fd20badc7e9659c3200a5e5545c",
+        "size": 1236541,
+        "files": 89,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/2685857768-df26d2d1a5ab109e-carpeta.zip"
       }
     ]
   }
