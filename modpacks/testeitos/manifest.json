@@ -1,12 +1,12 @@
 {
-  "pack_version": "1.0.0+bad14cc66a19",
+  "pack_version": "1.0.0+b779b6b8fce1",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.269",
   "pack_format": "parts",
   "files": "Este modpack necesita AleeLauncher 2.9.0 o más nuevo.",
   "parts": {
-    "sha256": "bad14cc66a19cac6e6dc2344eac1be21469bcc530826a55632bcce70d523be61",
+    "sha256": "b779b6b8fce154e3e482af0239096eb7d850dc382519d39b97441f0ee4e96465",
     "file_count": 105,
     "mod_count": 13,
     "files": [
@@ -30,9 +30,9 @@
       },
       {
         "path": "mods/AleeServerControl-NeoForge-1.21.1-0.65.1-beta.1.jar",
-        "sha256": "8420f1822bf31d5218f4d7a95ca0deba0e905f65dc4035cfea45cd97fbc90f7f",
-        "size": 12912486,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/099c4a74f9-8420f1822bf31d52-AleeServerControl-NeoForge-1.21.1-0.65.1-beta.1.jar"
+        "sha256": "a65563449fcaa8a9e7baf18e76474e3945bdb99075227f4209d564a616fa2580",
+        "size": 13004789,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/099c4a74f9-a65563449fcaa8a9-AleeServerControl-NeoForge-1.21.1-0.65.1-beta.1.jar"
       },
       {
         "path": "mods/curios-neoforge-9.6.1-1.21.1.jar",
