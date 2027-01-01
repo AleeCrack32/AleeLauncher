@@ -1,8 +1,8 @@
 {
-  "version": "2.16.0",
-  "url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.16.0-update.zip",
-  "sha256": "9b5e82853adf62b9148fda4a077f2b3407f96a774b884b263ad8a84d01daebb9",
-  "exe_url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.16.0.exe",
-  "exe_sha256": "1dce36eca0cc36cfd6b99ead91ac8aaee24110f517a6f38207f636dbd14236f7",
-  "notes": "v2.16.0: Tu skin se ve en los servidores del grupo, también sin cuenta comprada."
+  "version": "2.17.0",
+  "url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.17.0-update.zip",
+  "sha256": "b5f29643b1c88d0b03f4bec6de602538af23f0eaf418fc67bf499e1f7da1acb4",
+  "exe_url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.17.0.exe",
+  "exe_sha256": "cc321a8955cc5272c10fd5bba4a369b6e919be6a61b6c9f93039040d6254b1bc",
+  "notes": "v2.17.0: Elegí tu canción para la pantalla de carga."
 }
