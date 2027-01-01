@@ -1,14 +1,14 @@
 {
-  "pack_version": "1.0.0+b115a3db4e3f",
+  "pack_version": "1.0.0+117bc0da68b7",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.269",
   "pack_format": "parts",
   "files": "Este modpack necesita AleeLauncher 2.9.0 o más nuevo.",
   "parts": {
-    "sha256": "b115a3db4e3f163f354ac97cd8e43f0c2d704707ad740299a3aa798b5ff1909f",
-    "file_count": 105,
-    "mod_count": 13,
+    "sha256": "117bc0da68b7849581f3b10042294a584e41ecaaf979bc5f90ac1b97268515bc",
+    "file_count": 106,
+    "mod_count": 14,
     "files": [
       {
         "path": "config/fancymenu/assets/ale_carga.fma",
@@ -87,6 +87,12 @@
         "sha256": "142ffefe15bae72624a36498fa6b981a46c8c8fdbd9b69afffdcc5ac537fe462",
         "size": 28135217,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/9e24f825ca-142ffefe15bae726-minevegas-casino-neoforge-1.21.1-1.1.4.jar"
+      },
+      {
+        "path": "mods/skinrestorer-2.11.1-1.21-neoforge.jar",
+        "sha256": "f2c6962fd3102743f795d174d9419cf03ffd5b58f545903b04ee991b5e371a16",
+        "size": 286154,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/82999c4887-f2c6962fd3102743-skinrestorer-2.11.1-1.21-neoforge.jar"
       },
       {
         "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
