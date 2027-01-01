@@ -1,14 +1,14 @@
 {
-  "pack_version": "1.0.0+d52ac68908d4",
+  "pack_version": "1.0.0+88cfb87b9302",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.269",
   "pack_format": "parts",
   "files": "Este modpack necesita AleeLauncher 2.9.0 o más nuevo.",
   "parts": {
-    "sha256": "d52ac68908d4abad894738a7628a5dfb66aa4a20fe8a93c65165bdd12cdc88bb",
-    "file_count": 111,
-    "mod_count": 18,
+    "sha256": "88cfb87b9302f729cd7feefa809e6670f429aff79b22c996833679c03d321cc3",
+    "file_count": 112,
+    "mod_count": 19,
     "files": [
       {
         "path": "config/fancymenu/assets/ale_carga.fma",
@@ -45,6 +45,12 @@
         "sha256": "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b",
         "size": 411934,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/b52d117b04-84188457b9ef22e7-curios-neoforge-9.6.1-1.21.1.jar"
+      },
+      {
+        "path": "mods/diorama-0.13.0-neoforge-1.21.1.jar",
+        "sha256": "79f7f36d30c83686754903f9859d159e063ce02c0ec00a10fe3da3a10b8d699c",
+        "size": 1980583,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/08f6af8f67-79f7f36d30c83686-diorama-0.13.0-neoforge-1.21.1.jar"
       },
       {
         "path": "mods/drippyloadingscreen-earlywindow_neoforge_3.2.1_MC_1.21.1.jar",
