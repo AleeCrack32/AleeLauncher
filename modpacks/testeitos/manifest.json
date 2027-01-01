@@ -1,14 +1,14 @@
 {
-  "pack_version": "1.0.0+803619aeac51",
+  "pack_version": "1.0.0+8c2db9fcbe37",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.269",
   "pack_format": "parts",
   "files": "Este modpack necesita AleeLauncher 2.9.0 o más nuevo.",
   "parts": {
-    "sha256": "803619aeac51b089450822fa046988dcb390a5d5c722b04b087e1107b49ff98d",
-    "file_count": 107,
-    "mod_count": 14,
+    "sha256": "8c2db9fcbe37e965f8c67f9f24dc542a092cd0cf3a606588969bf8689103c16c",
+    "file_count": 110,
+    "mod_count": 17,
     "files": [
       {
         "path": "config/fancymenu/assets/ale_carga.fma",
@@ -35,6 +35,12 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/099c4a74f9-a9c37210ef60e563-AleeServerControl-NeoForge-1.21.1-0.65.1-beta.1.jar"
       },
       {
+        "path": "mods/Controlling-neoforge-1.21.1-19.0.7.jar",
+        "sha256": "369bbadd4b389884dcbe84f3d9fb0133167af9bc9b37d6912f44d35c9bb62aef",
+        "size": 77540,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/392d623551-369bbadd4b389884-Controlling-neoforge-1.21.1-19.0.7.jar"
+      },
+      {
         "path": "mods/curios-neoforge-9.6.1-1.21.1.jar",
         "sha256": "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b",
         "size": 411934,
@@ -53,6 +59,12 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/52e038c586-5aaeb63414a6d444-drippyloadingscreen_neoforge_3.2.1_MC_1.21.1.jar"
       },
       {
+        "path": "mods/emi-1.1.24+1.21.1+neoforge.jar",
+        "sha256": "b68691f94f0727fc517cac2ab55bd6658d1179cc8cc715fe610b60c37469bc4c",
+        "size": 1111538,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/d3f10b4fd3-b68691f94f0727fc-emi-1.1.24_1.21.1_neoforge.jar"
+      },
+      {
         "path": "mods/fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
         "sha256": "4f700ca20bbdac4d715ad0070addec1e2b6b1da386f59eabd8f101ca414697b1",
         "size": 37876692,
@@ -69,6 +81,12 @@
         "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314",
         "size": 2540723,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/abb7f9f604-60d5f8bf52f25e99-iris-neoforge-1.8.14-beta.1_mc1.21.1.jar"
+      },
+      {
+        "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
+        "sha256": "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810",
+        "size": 726853,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/b0a8e0b0b3-276f1f65a20d04f5-Jade-1.21.1-NeoForge-15.10.6.jar"
       },
       {
         "path": "mods/konkrete_neoforge_1.9.9_MC_1.21.jar",
