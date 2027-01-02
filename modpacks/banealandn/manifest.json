@@ -1,12 +1,12 @@
 {
-  "pack_version": "1.0.0+8e32bec43f15",
+  "pack_version": "1.0.0+926ab67ac9ff",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
   "pack_format": "parts",
   "files": "Este modpack necesita AleeLauncher 2.9.0 o más nuevo.",
   "parts": {
-    "sha256": "8e32bec43f150c830acc4a3d57938fff0ddf0fdb39b686b9513176c28c4b8213",
+    "sha256": "926ab67ac9ff78fb7ff7a10a398b8839da754d33c7ad0f71c4172581affb0af5",
     "file_count": 1150,
     "mod_count": 178,
     "files": [
@@ -1458,9 +1458,9 @@
       },
       {
         "path": "mods/AleeServerControl-NeoForge-1.21.1-0.65.1-beta.1.jar",
-        "sha256": "a0f84c72902d57a852661bf5626f7d93eaa460584a87e6654e29aa3e227d9225",
-        "size": 16407440,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/099c4a74f9-a0f84c72902d57a8-AleeServerControl-NeoForge-1.21.1-0.65.1-beta.1.jar"
+        "sha256": "69c97350f61130f50194afeabb75a2bee1e123e6650896a8c391edd112134ab8",
+        "size": 16578422,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/099c4a74f9-69c97350f61130f5-AleeServerControl-NeoForge-1.21.1-0.65.1-beta.1.jar"
       },
       {
         "path": "mods/appleskin-neoforge-mc1.21-3.0.9.jar",
