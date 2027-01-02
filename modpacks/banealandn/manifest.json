@@ -1,14 +1,14 @@
 {
-  "pack_version": "1.0.0+2bfcd7501841",
+  "pack_version": "1.0.0+c7136e0d09d9",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
   "pack_format": "parts",
   "files": "Este modpack necesita AleeLauncher 2.9.0 o más nuevo.",
   "parts": {
-    "sha256": "2bfcd750184102dfa257decff3dede953e2fc97a1134702c2a5bb9b469d2e038",
-    "file_count": 1149,
-    "mod_count": 177,
+    "sha256": "c7136e0d09d9e8b3a6e4bff9b8b8868fc6ed4d9ab5d575a1a84e798ec474735d",
+    "file_count": 1150,
+    "mod_count": 178,
     "files": [
       {
         "path": ".sable/natives/ale-assets-ss_yb0e6/099c4a74f9-c7fae3a398a3646f-AleeServerControl-NeoForge-1.21.1-0.65.1-beta.1.jar",
@@ -1455,6 +1455,12 @@
         "sha256": "a24674330b8de59a02e0ebe4dd81fcff15d90e8c1cdcc32980d73c1cab050933",
         "size": 195730,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/653c3cfc59-a24674330b8de59a-AdvancementPlaques-1.21.1-neoforge-1.6.8.jar"
+      },
+      {
+        "path": "mods/AleeServerControl-NeoForge-1.21.1-0.65.1-beta.1.jar",
+        "sha256": "0507e5a8c608b96dc39f4ec887121c2eb01c2a4cce2cc54adc3987dcff219758",
+        "size": 16392520,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/099c4a74f9-0507e5a8c608b96d-AleeServerControl-NeoForge-1.21.1-0.65.1-beta.1.jar"
       },
       {
         "path": "mods/appleskin-neoforge-mc1.21-3.0.9.jar",
