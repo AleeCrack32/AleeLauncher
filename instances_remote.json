@@ -264,9 +264,9 @@
       "server_port": 25565,
       "modpack_manifest_url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/modpacks/testeitos/manifest.json",
       "enabled": true,
-      "status": "hidden",
+      "status": "available",
       "description": ""
     }
   ],
-  "catalog_revision": 1798865105788
+  "catalog_revision": 1798873195456
 }
