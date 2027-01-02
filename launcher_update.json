@@ -1,8 +1,8 @@
 {
-  "version": "2.17.1",
-  "url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.17.1-update.zip",
-  "sha256": "2a8602cbc505f923e78f77b89888b08e37b1068311e4d6e799ba16f0c4374971",
-  "exe_url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.17.1.exe",
-  "exe_sha256": "bdba634cab1f6af160d09df6f2d3247c481e266f290f6cfd63992e285be5c711",
-  "notes": "v2.17.1: La canción de carga acepta MP3 con tapa grande."
+  "version": "2.18.0",
+  "url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.18.0-update.zip",
+  "sha256": "5804327ad822f21591de2173710838dbbbc9a40bcb908e11c076190215743f76",
+  "exe_url": "https://raw.githubusercontent.com/AleeCrack32/AleeLauncher/main/AleLauncher-v2.18.0.exe",
+  "exe_sha256": "3eec31fc0396a460c8cf597c7ab59d60ba6fa4fee3e37e2f9704e4c502c8b3ff",
+  "notes": "v2.18.0: La canción de carga suena hasta el menú del juego."
 }
