@@ -1,14 +1,14 @@
 {
-  "pack_version": "1.0.0+4bbd4013e9c1",
+  "pack_version": "1.0.0+2bfcd7501841",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.265",
   "pack_format": "parts",
   "files": "Este modpack necesita AleeLauncher 2.9.0 o más nuevo.",
   "parts": {
-    "sha256": "4bbd4013e9c14c249286f0774c5c8932a058e96b066b266c95004e935c77c198",
-    "file_count": 1210,
-    "mod_count": 238,
+    "sha256": "2bfcd750184102dfa257decff3dede953e2fc97a1134702c2a5bb9b469d2e038",
+    "file_count": 1149,
+    "mod_count": 177,
     "files": [
       {
         "path": ".sable/natives/ale-assets-ss_yb0e6/099c4a74f9-c7fae3a398a3646f-AleeServerControl-NeoForge-1.21.1-0.65.1-beta.1.jar",
@@ -1457,36 +1457,6 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/653c3cfc59-a24674330b8de59a-AdvancementPlaques-1.21.1-neoforge-1.6.8.jar"
       },
       {
-        "path": "mods/AleeServerControl-NeoForge-1.21.1-0.65.1-beta.1.jar",
-        "sha256": "3356c718cc82626bd600d6cafd2685bbe21e172fee26031a01b47ee7886bec5d",
-        "size": 12426488,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/099c4a74f9-3356c718cc82626b-AleeServerControl-NeoForge-1.21.1-0.65.1-beta.1.jar"
-      },
-      {
-        "path": "mods/Apotheosis-1.21.1-8.9.0.jar",
-        "sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-        "size": 7184314,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/2fa8c581c0-23a8b4a21d0d8744-Apotheosis-1.21.1-8.9.0.jar"
-      },
-      {
-        "path": "mods/ApothicAttributes-1.21.1-2.11.0.jar",
-        "sha256": "17c42bb6dd5c0d820fe090e1bb5959578cd5ab7b70caf98a2a59b319fcc7e1ba",
-        "size": 319609,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/1471550d43-17c42bb6dd5c0d82-ApothicAttributes-1.21.1-2.11.0.jar"
-      },
-      {
-        "path": "mods/ApothicEnchanting-1.21.1-1.6.4.jar",
-        "sha256": "aff9837f45c1c981d47a9e60b780c37a151ef881937faf5f72092895104c8bbb",
-        "size": 5422885,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/d99f899fb6-aff9837f45c1c981-ApothicEnchanting-1.21.1-1.6.4.jar"
-      },
-      {
-        "path": "mods/ApothicSpawners-1.21.1-1.4.0.jar",
-        "sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
-        "size": 129784,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/631044b2c4-f0cbc52ad6069977-ApothicSpawners-1.21.1-1.4.0.jar"
-      },
-      {
         "path": "mods/appleskin-neoforge-mc1.21-3.0.9.jar",
         "sha256": "38b48dd6231341c9f964ce6e42c57ec866c6cc8f72bec938390a59bafb3922df",
         "size": 75804,
@@ -1497,12 +1467,6 @@
         "sha256": "aa558d884c9d35399bf5471e042d6be30c32e4a1cf0a5d06a4480ad49dba3ac0",
         "size": 584731,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/87b41ea974-aa558d884c9d3539-architectury-13.0.12-neoforge.jar"
-      },
-      {
-        "path": "mods/argentinasdelightreborn-0.0.23-neoforge-1.21.1.jar",
-        "sha256": "89e9d702a82d472e2d66633e463502991bc1cc97318333d770c71e73531de4e5",
-        "size": 1414962,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/8623fe520c-89e9d702a82d472e-argentinasdelightreborn-0.0.23-neoforge-1.21.1.jar"
       },
       {
         "path": "mods/artifacts-neoforge-13.2.5.jar",
@@ -1565,12 +1529,6 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/c833b61c8a-008bd2a5c3f063aa-betterinvisibility-1.21.1-1.0.7.jar"
       },
       {
-        "path": "mods/BOMD-NeoForge-1.21-1.3.3.jar",
-        "sha256": "93da8753a00229e41c5ed399e6cf849737e7bd9b4109d5d8e4ad3a20136deb82",
-        "size": 1952017,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/6c47aeb663-93da8753a00229e4-BOMD-NeoForge-1.21-1.3.3.jar"
-      },
-      {
         "path": "mods/bookshelf-neoforge-1.21.1-21.1.81.jar",
         "sha256": "19e88d40da2b6a114c2b808f7fb469d96e66a5379df0a8a43fcb7834498b3e76",
         "size": 328813,
@@ -1581,12 +1539,6 @@
         "sha256": "2f7055216da0ee436e558315f8a15e6a53d866e04c58740d02f2eb5984aeaffd",
         "size": 47359,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/3a1903a461-2f7055216da0ee43-borderless-neoforge-1.21.1-1.7.5_1-all.jar"
-      },
-      {
-        "path": "mods/BrewinAndChewin-neoforge-4.5.0+1.21.1.jar",
-        "sha256": "9f6581823c2449dde4ac1e9b4f5a7cc226c42e058e656741ab392f714f443971",
-        "size": 1575450,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/24b0b62d1b-9f6581823c2449dd-BrewinAndChewin-neoforge-4.5.0_1.21.1.jar"
       },
       {
         "path": "mods/BuildCraft-Community-Edition-8.0.32-1.21.1-neoforge.jar",
@@ -1601,22 +1553,10 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/42a888a111-04012924618c2321-butchercraft-2.6.5.jar"
       },
       {
-        "path": "mods/camera-neoforge-1.21.1-1.0.22.jar",
-        "sha256": "9df29ae6f40e1aa9a7abdb9811403b3c00045fa7a5c59eba34f476d4b5d99499",
-        "size": 307439,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/97016fe905-9df29ae6f40e1aa9-camera-neoforge-1.21.1-1.0.22.jar"
-      },
-      {
         "path": "mods/CerbonsAPI-NeoForge-1.21-1.3.0.jar",
         "sha256": "5c750762b31ab79127df6f455351fe79793d8c2b41e1a0f94b335a5a1123534d",
         "size": 250545,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/bba8c88605-5c750762b31ab791-CerbonsAPI-NeoForge-1.21-1.3.0.jar"
-      },
-      {
-        "path": "mods/chat_heads-0.15.7-neoforge-1.21.jar",
-        "sha256": "02e10437ceeed34e14e0efe206204658e4b8aa8ee7df10f2a9e28ac20f1b0391",
-        "size": 91948,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/109bd8ab28-02e10437ceeed34e-chat_heads-0.15.7-neoforge-1.21.jar"
       },
       {
         "path": "mods/chipped-neoforge-1.21.1-4.0.2.jar",
@@ -1667,12 +1607,6 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/392d623551-369bbadd4b389884-Controlling-neoforge-1.21.1-19.0.7.jar"
       },
       {
-        "path": "mods/copycats-3.0.11-mc.1.21.1-neoforge.jar",
-        "sha256": "eab9c71e0cc133c38f1063fc9c892599207240a1f0559ce1e3ecddc4ad7aa759",
-        "size": 1805121,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/8f3a909124-eab9c71e0cc133c3-copycats-3.0.11-mc.1.21.1-neoforge.jar"
-      },
-      {
         "path": "mods/Corgilib-NeoForge-1.21.1-5.0.0.10.jar",
         "sha256": "ae720bcc5bdff1483b0bfc7502ff885b5f27e4aaef920ba23c0f6d012c390f82",
         "size": 309788,
@@ -1701,30 +1635,6 @@
         "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
         "size": 19123767,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/6681fe660a-ef87fe5709f1ba1f-create-1.21.1-6.0.10.jar"
-      },
-      {
-        "path": "mods/create-enchantment-industry-2.4.2.jar",
-        "sha256": "81f192bb53888e01f87a82eaac2f261c93715f2221dbcf5d8a8d414f912f75ef",
-        "size": 1283517,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/c5078fbe3e-81f192bb53888e01-create-enchantment-industry-2.4.2.jar"
-      },
-      {
-        "path": "mods/create_better_motors-4.0.0.jar",
-        "sha256": "d80322eded19804762d97af964df27cb336cd839dac4d0391649307b493a7585",
-        "size": 397376,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/eb345c7c6c-d80322eded198047-create_better_motors-4.0.0.jar"
-      },
-      {
-        "path": "mods/createaddition-1.7.2.jar",
-        "sha256": "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414",
-        "size": 1772844,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/0ec1f46b97-71e9c3ac39089e72-createaddition-1.7.2.jar"
-      },
-      {
-        "path": "mods/CreateDragonsPlus-1.11.9.jar",
-        "sha256": "37f05a6775bbe811fe8c2833fa6289a1c704d0b25bdd5f239d343a5c6f62ed8a",
-        "size": 1085674,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/16b4157da9-37f05a6775bbe811-CreateDragonsPlus-1.11.9.jar"
       },
       {
         "path": "mods/CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar",
@@ -1763,28 +1673,10 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/b52d117b04-84188457b9ef22e7-curios-neoforge-9.6.1-1.21.1.jar"
       },
       {
-        "path": "mods/darkutils-neoforge-1.21.1-21.1.1.jar",
-        "sha256": "0935344092f0688022ff159d2eb317f5a06ebc955656b88bd819bfbd14994e7d",
-        "size": 201305,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/37be275178-0935344092f06880-darkutils-neoforge-1.21.1-21.1.1.jar"
-      },
-      {
         "path": "mods/diorama-0.13.0-neoforge-1.21.1.jar",
         "sha256": "79f7f36d30c83686754903f9859d159e063ce02c0ec00a10fe3da3a10b8d699c",
         "size": 1980583,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/08f6af8f67-79f7f36d30c83686-diorama-0.13.0-neoforge-1.21.1.jar"
-      },
-      {
-        "path": "mods/disenchanting_table-merged-1.21.1-5.0.2.jar",
-        "sha256": "bdb4f294f968b0e5bb75fe4b9bfe65563add01da2e34df81ba6c65fb7e77dc9c",
-        "size": 306197,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/b6c6fdc7b5-bdb4f294f968b0e5-disenchanting_table-merged-1.21.1-5.0.2.jar"
-      },
-      {
-        "path": "mods/distraction_free_recipes-neoforge-1.2.2-1.21.1.jar",
-        "sha256": "f5cceae8395e7c15275c8c8cddecf52beb225be6a818b0be88aa43160d9305fa",
-        "size": 81434,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/34d66bd4b6-f5cceae8395e7c15-distraction_free_recipes-neoforge-1.2.2-1.21.1.jar"
       },
       {
         "path": "mods/drippyloadingscreen-earlywindow_neoforge_3.2.1_MC_1.21.1.jar",
@@ -1811,46 +1703,10 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/7a972f6de2-065ac4275f0d8f82-dynamiclights-1.21.1.2NF.jar"
       },
       {
-        "path": "mods/dynamiclights-v1.9.3-mc1.17-26.2.9-mod.jar",
-        "sha256": "055b07436bc0c4f175345657e09e5375a529520aa1f9d06af557b413d7815fc6",
-        "size": 426439,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/450c4b900a-055b07436bc0c4f1-dynamiclights-v1.9.3-mc1.17-26.2.9-mod.jar"
-      },
-      {
-        "path": "mods/easy_npc-neoforge-1.21.1-7.22.2.jar",
-        "sha256": "15087676938a3fdbe889df25abd9720be0ea75557090d4f2a50d295cc117f45d",
-        "size": 3184294,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/04e6c67ad6-15087676938a3fdb-easy_npc-neoforge-1.21.1-7.22.2.jar"
-      },
-      {
-        "path": "mods/easy_npc_bundle-neoforge-1.21.1-7.22.2.jar",
-        "sha256": "1d023967066c73814f6a3dbe58db2d40e3d4857d39fd4c0a4a9032943decd19b",
-        "size": 25224,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/749bad1eed-1d023967066c7381-easy_npc_bundle-neoforge-1.21.1-7.22.2.jar"
-      },
-      {
-        "path": "mods/easy_npc_config_ui-neoforge-1.21.1-7.22.2.jar",
-        "sha256": "9af898417b0dbb766c533630a017fd42175c69e4fbf080cbc1b3ae3480ca5ee4",
-        "size": 1040869,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/d3d964aaeb-9af898417b0dbb76-easy_npc_config_ui-neoforge-1.21.1-7.22.2.jar"
-      },
-      {
-        "path": "mods/Ecologics-NeoForge-1.21.1-2.3.12.jar",
-        "sha256": "abf200cc7a3e6c5583845b7f69f12a9b22127b52aadd8a71848b22acbfa40340",
-        "size": 2186734,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/9bec6f296b-abf200cc7a3e6c55-Ecologics-NeoForge-1.21.1-2.3.12.jar"
-      },
-      {
         "path": "mods/elevatorid-neoforge-1.21.1-1.11.4.jar",
         "sha256": "c3908b14549addaa18951c473d2d1f67a3df61bcf5599c6031e71ca5685bf14c",
         "size": 191190,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/8cbcec275e-c3908b14549addaa-elevatorid-neoforge-1.21.1-1.11.4.jar"
-      },
-      {
-        "path": "mods/emf_compat_core_neoforge_1.21.1_2.4.0.jar",
-        "sha256": "2a05e77ca5cc9eaae93aca56983edc4b5eec6db6dfb0f6bf3cd04f4b83dc0572",
-        "size": 188553,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/68d72d67e9-2a05e77ca5cc9eaa-emf_compat_core_neoforge_1.21.1_2.4.0.jar"
       },
       {
         "path": "mods/emi-1.1.24+1.21.1+neoforge.jar",
@@ -1869,36 +1725,6 @@
         "sha256": "b52118e67406575fa1a7470687e85d512e3257084b9d7dd92fd5139426fb7574",
         "size": 466654,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/32750e4199-b52118e67406575f-emi_loot-0.7.10-1.21-neoforge.jar"
-      },
-      {
-        "path": "mods/emi_ores-1.3+1.21.1+neoforge.jar",
-        "sha256": "079e92666e61d0c15671f73f89191d6e5b71f4b70c6abbf97be273bd76a1ce52",
-        "size": 116663,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/784e266520-079e92666e61d0c1-emi_ores-1.3_1.21.1_neoforge.jar"
-      },
-      {
-        "path": "mods/EMIProfessions-neoforge-1.21.1-1.0.3.jar",
-        "sha256": "c034cc140abf7e360e1ef60b597e825862e65287107eadc7e33419c1c50c466e",
-        "size": 23544,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/56ad1e5a92-c034cc140abf7e36-EMIProfessions-neoforge-1.21.1-1.0.3.jar"
-      },
-      {
-        "path": "mods/enchdesc-neoforge-1.21.1-21.1.11.jar",
-        "sha256": "868d3eab3305d96dd3ecf510d18a7aa7444e2aea168695cf4aff23a96bec975f",
-        "size": 82648,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/667b233737-868d3eab3305d96d-enchdesc-neoforge-1.21.1-21.1.11.jar"
-      },
-      {
-        "path": "mods/entity_model_features-3.3.15-1.21-neoforge.jar",
-        "sha256": "ca2f7f8d4f0f3a7a7c375451ea94a64beca9132982ecaa0fde93567ef09da16f",
-        "size": 667184,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/1215716a02-ca2f7f8d4f0f3a7a-entity_model_features-3.3.15-1.21-neoforge.jar"
-      },
-      {
-        "path": "mods/entity_texture_features-7.2.8-1.21-neoforge.jar",
-        "sha256": "58992c1165c78bc611e1e1d4d2a38e8f54dd628d2c4dcdedbdab98668476568d",
-        "size": 818036,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/9b0a7b3d29-58992c1165c78bc6-entity_texture_features-7.2.8-1.21-neoforge.jar"
       },
       {
         "path": "mods/entityculling-neoforge-1.12.2-mc1.21.1.jar",
@@ -1943,16 +1769,10 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/6393a41ec5-588bc09f0f43e04e-extra-mod-integrations-all-neoforge-1.0.3_1.21.1.jar"
       },
       {
-        "path": "mods/fancymenu_neoforge_3.11.1_MC_1.21.1.jar",
-        "sha256": "c5091091dc24c3c4625466bbd2e577531f4b1e3747355c684d55222d9eb5168d",
-        "size": 37826919,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/76924dab09-c5091091dc24c3c4-fancymenu_neoforge_3.11.1_MC_1.21.1.jar"
-      },
-      {
-        "path": "mods/farmers_sandwiches-0.1.2-neoforge-1.21.1.jar",
-        "sha256": "900a765dc6e92ea5987b7589325c2a9241d1a5f1c8da92a4e585bc2920c5f959",
-        "size": 242139,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/cb57d0991b-900a765dc6e92ea5-farmers_sandwiches-0.1.2-neoforge-1.21.1.jar"
+        "path": "mods/fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
+        "sha256": "4f700ca20bbdac4d715ad0070addec1e2b6b1da386f59eabd8f101ca414697b1",
+        "size": 37876692,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/20517da672-4f700ca20bbdac4d-fancymenu_neoforge_3.11.2_MC_1.21.1.jar"
       },
       {
         "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
@@ -1961,22 +1781,10 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/a86854f40e-139ad7696462c89c-FarmersDelight-1.21.1-1.3.4.jar"
       },
       {
-        "path": "mods/farmerspizzeria-1.3.0-neoforge-1.21.1.jar",
-        "sha256": "fa63fcbf2509b7e757f051bebeb7a6c9adf2a5c34e8ce45bf3b0ae36aed59ff1",
-        "size": 440468,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/e4a3e1e13a-fa63fcbf2509b7e7-farmerspizzeria-1.3.0-neoforge-1.21.1.jar"
-      },
-      {
         "path": "mods/farmingforblockheads-neoforge-1.21.1-21.1.14.jar",
         "sha256": "473e1e2fe970df030119f4d1e0214bcf0fd9b1673912c63bf6c5b5a75e65d2de",
         "size": 895570,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/8c433279a9-473e1e2fe970df03-farmingforblockheads-neoforge-1.21.1-21.1.14.jar"
-      },
-      {
-        "path": "mods/farsight-1.21.1-5.8.jar",
-        "sha256": "245eb0d75f1e418bd31dc8e25cf4963613c4174a6b5f32d14f14203cbab466ba",
-        "size": 31165,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/9f9658b22b-245eb0d75f1e418b-farsight-1.21.1-5.8.jar"
       },
       {
         "path": "mods/ferritecore-7.0.3-neoforge.jar",
@@ -2033,12 +1841,6 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/a81478d3d4-b3f33436070b7ae4-ftb-teams-neoforge-2101.1.12.jar"
       },
       {
-        "path": "mods/fullbrightnesstoggle-1.21.1-4.9.jar",
-        "sha256": "78e562d37a60096a9f2d51238fe92be12f9e88db0169000d8fd0e079e93381e5",
-        "size": 42617,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/6cc2e5228c-78e562d37a60096a-fullbrightnesstoggle-1.21.1-4.9.jar"
-      },
-      {
         "path": "mods/fusion-1.3.17-neoforge-mc1.21.1.jar",
         "sha256": "8038ec768a3695873d0fc1c1cf9ca008dbc5d9581a8d77b3a1cd708c767dc89a",
         "size": 949827,
@@ -2063,12 +1865,6 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/dd601b8528-1035acdd7d791c18-gachaaddiction-1.1.4.jar"
       },
       {
-        "path": "mods/gambling-items-1.21.1-neoforge-0.2.2.jar",
-        "sha256": "5600c3bb8758419048a81ebe868c18c8a4d5d6767720b8b08d2630c2543bd63e",
-        "size": 1889455,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/233576af36-5600c3bb87584190-gambling-items-1.21.1-neoforge-0.2.2.jar"
-      },
-      {
         "path": "mods/gbf-1.21.1-1.0.2.jar",
         "sha256": "48984167d9e0b3c8608497dc1a09a26b1fa26e8297b0f9e6ad065e5513a776a1",
         "size": 147655,
@@ -2079,12 +1875,6 @@
         "sha256": "f1d8bb6beb736d566e1ef5f9cf53ffe32d820668c79ca4599c856c61f4aed9ee",
         "size": 639024,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/bd90cbaacc-f1d8bb6beb736d56-geckolib-neoforge-1.21.1-4.9.6.jar"
-      },
-      {
-        "path": "mods/GEODE-v1.0.4-RP1.117.0-mc1.18-26.3.jar",
-        "sha256": "ca4be2705d17a51e3ceb84d2249b09ed0fba8f3a688e20d85d3eae942e679a11",
-        "size": 10385680,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/c9ab5c3adb-ca4be2705d17a51e-GEODE-v1.0.4-RP1.117.0-mc1.18-26.3.jar"
       },
       {
         "path": "mods/gnetum-3.3.7.jar",
@@ -2123,22 +1913,10 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/e32710d1dc-7d7b1d7b9f71d530-ImmediatelyFast-NeoForge-1.6.15_1.21.1.jar"
       },
       {
-        "path": "mods/immersive_melodies-neoforge-0.8.6-1.21.1.jar",
-        "sha256": "d3bcb067dd78f39a94abdfdd1073b1cf3ceeb42beb43477fcaeb7dd673286d14",
-        "size": 5573555,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/99ab817389-d3bcb067dd78f39a-immersive_melodies-neoforge-0.8.6-1.21.1.jar"
-      },
-      {
         "path": "mods/immersivehotbar-1.3.0-neoforge-1.21-1.21.1.jar",
         "sha256": "dcae589954c1d0924c33c630716a0655b83e0ae213c8e7971a4e66b080f3134e",
         "size": 190601,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/3abe8387ba-dcae589954c1d092-immersivehotbar-1.3.0-neoforge-1.21-1.21.1.jar"
-      },
-      {
-        "path": "mods/immersivepanoramas-neoforge-1.1-1.21.1.jar",
-        "sha256": "5752a2b248a647cbc581ba5d63e3e83005ac73afb29be1ce24594b957c6e9ac1",
-        "size": 87582,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/096638fa3e-5752a2b248a647cb-immersivepanoramas-neoforge-1.1-1.21.1.jar"
       },
       {
         "path": "mods/ImmersiveUI-NEOFORGE-0.3.3+1.21.1.jar",
@@ -2201,30 +1979,6 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/b0a8e0b0b3-276f1f65a20d04f5-Jade-1.21.1-NeoForge-15.10.6.jar"
       },
       {
-        "path": "mods/jdamageindicators-neoforge-1.21.1-2.3.1.jar",
-        "sha256": "459e519a14f27debae3ec51cc0d66edca84bedaf07f8641a32b9cf5fd1a82354",
-        "size": 118221,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/bd19e53e89-459e519a14f27deb-jdamageindicators-neoforge-1.21.1-2.3.1.jar"
-      },
-      {
-        "path": "mods/jeed-1.21-2.3.6-neoforge.jar",
-        "sha256": "5b31eaada6fd284455243897f9e6a679a760986b53c34afe1d8b48d3a53a3293",
-        "size": 166848,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/ba507a8adf-5b31eaada6fd2844-jeed-1.21-2.3.6-neoforge.jar"
-      },
-      {
-        "path": "mods/justenoughbreeding-neoforge-1.21.1-3.3.1.jar",
-        "sha256": "6541ebcbaeb6cd6638ce01e509c38122e744e1d849bfdbd94e4097b54cd555d3",
-        "size": 626813,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/a9d288aa4c-6541ebcbaeb6cd66-justenoughbreeding-neoforge-1.21.1-3.3.1.jar"
-      },
-      {
-        "path": "mods/justzoom_neoforge_3.1.0_MC_1.21.1.jar",
-        "sha256": "636885577b2ec47b10abeb62d0f35d5b2267c88ed5c43ed7ea9b3955858cb314",
-        "size": 168109,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/da668064c6-636885577b2ec47b-justzoom_neoforge_3.1.0_MC_1.21.1.jar"
-      },
-      {
         "path": "mods/konkrete_neoforge_1.9.9_MC_1.21.jar",
         "sha256": "791c5538751dd3015ef3a2ce92d98719e1a28a48ebbd817b78506771256654cd",
         "size": 618842,
@@ -2237,12 +1991,6 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/3fb5addc15-1aa52c3e992d8ee4-kotlinforforge-5.13.0-all.jar"
       },
       {
-        "path": "mods/letsdo-vinery-neoforge-1.5.6.jar",
-        "sha256": "7e5e4e901a599a499bd510490ec12e72e8547e53b61790778fa7848852c451ec",
-        "size": 2570708,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/a7f0fb9cdf-7e5e4e901a599a49-letsdo-vinery-neoforge-1.5.6.jar"
-      },
-      {
         "path": "mods/lithium-neoforge-0.15.4+mc1.21.1.jar",
         "sha256": "488f33216030c1cb0baa33e59de3d657d08d5795a6c2080c8c8bbbc133fc8757",
         "size": 774220,
@@ -2253,12 +2001,6 @@
         "sha256": "e0da669fa5facc61a09b9b7bae21b322993de1fcd1eb05787adffb7309598cca",
         "size": 1023751,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/9186f01757-e0da669fa5facc61-lithostitched-1.8.1-neoforge-21.1.jar"
-      },
-      {
-        "path": "mods/LittleFrames_NEOFORGE_v1.5.0_mc1.21.1.jar",
-        "sha256": "b5df0a33c340adfd494a8b4ae598a099ba4cb61a8f092d3c505d0691c9eef746",
-        "size": 70408,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/f29799172f-b5df0a33c340adfd-LittleFrames_NEOFORGE_v1.5.0_mc1.21.1.jar"
       },
       {
         "path": "mods/Lookin-Sharp-neoforge-1.0.5.jar",
@@ -2285,28 +2027,10 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/d774746d73-5c74de4709d1c13b-lootr-neoforge-1.21.1-1.11.38.127.jar"
       },
       {
-        "path": "mods/malisisdoorsreborn-neoforge-1.21.1-1.0.20.jar",
-        "sha256": "ee3d543c2599366a4278ec6b6b583cb1a96592d028a9e943c627a196b0c086f4",
-        "size": 4937983,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/77ec536672-ee3d543c2599366a-malisisdoorsreborn-neoforge-1.21.1-1.0.20.jar"
-      },
-      {
         "path": "mods/mcw-furniture-3.4.1-mc1.21.1neoforge.jar",
         "sha256": "819fda8059b210e9de8b9275c8b8e0d931054af5a5ad47771c72d9fd4ab85e88",
         "size": 2080436,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/51da5f2158-819fda8059b210e9-mcw-furniture-3.4.1-mc1.21.1neoforge.jar"
-      },
-      {
-        "path": "mods/mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar",
-        "sha256": "e4b0e5a5b67decc2285e71f017fb4f60284796fa0838de3edeaf6b7cb0395735",
-        "size": 673871,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/c33678c51f-e4b0e5a5b67decc2-mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar"
-      },
-      {
-        "path": "mods/mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar",
-        "sha256": "8970c40ec622edd34c9b055226b403af08ab441c77303a6dc625ae18005f8184",
-        "size": 1261268,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/aade67c1c5-8970c40ec622edd3-mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar"
       },
       {
         "path": "mods/melody_neoforge_1.0.10_MC_1.21.jar",
@@ -2339,12 +2063,6 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/2d97222dd5-6d9a639254cb2bc1-monolib-neoforge-1.21.1-4.1.2.jar"
       },
       {
-        "path": "mods/MoogsNetherStructures-universal-1.21-3.1.1.jar",
-        "sha256": "46e0506264bd66df1ec6fb031f75d6b7f4660ad5f874b5df446dc1a3beebe7f6",
-        "size": 3916038,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/d8702287cc-46e0506264bd66df-MoogsNetherStructures-universal-1.21-3.1.1.jar"
-      },
-      {
         "path": "mods/MoogsSoaringStructures-universal-1.21-2.3.0.jar",
         "sha256": "e09d3e97a7908dfed84c9bc028c770d922bf4096df33fd6d2509495c10eaa5f3",
         "size": 5073310,
@@ -2375,12 +2093,6 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/57420e4e62-29008acad340cce4-mrpg-lib-neoforge-2.8.4-1.21.1.jar"
       },
       {
-        "path": "mods/naturalist-2.0.7-neoforge-1.21.1.jar",
-        "sha256": "2740593710eba0a917f862e535f3e2ef06c39ccdd6441986da02f9dd4394f03a",
-        "size": 11347884,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/234bebd5fb-2740593710eba0a9-naturalist-2.0.7-neoforge-1.21.1.jar"
-      },
-      {
         "path": "mods/NaturesCompass-1.21.1-3.4.0-neoforge.jar",
         "sha256": "0e249ac11b2f916c5570d9679e188da652fa5664ba9cdb7be5dc9ff69497539c",
         "size": 224657,
@@ -2391,18 +2103,6 @@
         "sha256": "a327e886c878506dcd81099507c482d02a23e5f7fd75e347f9d4ea3568339377",
         "size": 72381,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/6f91557af7-a327e886c878506d-neo_language_reload-1.0.0.jar"
-      },
-      {
-        "path": "mods/NeoForge1.21.1-EXPHopper-1.3.0_projectid-1817973.jar",
-        "sha256": "774f16df120e8dbc87e9f12ed0e109cbf53494475d0dae1388f13bfad15e2731",
-        "size": 60573,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/17c9f35605-774f16df120e8dbc-NeoForge1.21.1-EXPHopper-1.3.0_projectid-1817973.jar"
-      },
-      {
-        "path": "mods/NeoForge1.21.1-TakeLava-1.3.1b_projectid-1595380.jar",
-        "sha256": "22d1b9d5f22e478a155c2982eb93476ae97d0f3889b7ddc96618a3861e8e1980",
-        "size": 11966818,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/ceb36943bd-22d1b9d5f22e478a-NeoForge1.21.1-TakeLava-1.3.1b_projectid-1595380.jar"
       },
       {
         "path": "mods/new_slab_variants-merged-1.21.1-3.0.1.jar",
@@ -2477,18 +2177,6 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/ef16f0b285-b49535698de9c7b5-PickUpNotifier-v21.1.1-1.21.1-NeoForge.jar"
       },
       {
-        "path": "mods/pigpen-neoforge-1.21.1-21.1.5.jar",
-        "sha256": "8088c95c8a0052101de542c2554e98d43b8abc9f72a803b63120914bf6958985",
-        "size": 39468,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/72d7063c34-8088c95c8a005210-pigpen-neoforge-1.21.1-21.1.5.jar"
-      },
-      {
-        "path": "mods/PingHUD-4.0.jar",
-        "sha256": "4dba069929e509b2ae80975981bde178a7870cd104d260fba96ecf74cb431bf6",
-        "size": 4624,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/c43eeb51f6-4dba069929e509b2-PingHUD-4.0.jar"
-      },
-      {
         "path": "mods/Placebo-1.21.1-9.9.4.jar",
         "sha256": "d8952c019d6e54befe37155bc9876985ec57bf73dd33872115c7a65ac6bceba0",
         "size": 326063,
@@ -2505,12 +2193,6 @@
         "sha256": "bec8118978adeb052de9c4eaf9a595830621d82515a764f32f9c8a4dd52ab94b",
         "size": 174972,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/f96881344d-bec8118978adeb05-polymorph-neoforge-1.1.0_1.21.1.jar"
-      },
-      {
-        "path": "mods/pooltable-1.8.1.jar",
-        "sha256": "c5f80c8e779603bb929d42f61da7d739be848daeba87b71d29d282ca5017476e",
-        "size": 593327,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/b0d3cdc9c6-c5f80c8e779603bb-pooltable-1.8.1.jar"
       },
       {
         "path": "mods/prickle-neoforge-1.21.1-21.1.11.jar",
@@ -2633,12 +2315,6 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/dd51618ee3-108cac1fe49d0dc2-sound-physics-remastered-neoforge-1.21.1-1.5.2.jar"
       },
       {
-        "path": "mods/soundattract-7.1.2.jar",
-        "sha256": "04ba277c5284afa1ab4662400c701da6c439726e332e8d7258364da9f2844da1",
-        "size": 3068579,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/9b38934f00-04ba277c5284afa1-soundattract-7.1.2.jar"
-      },
-      {
         "path": "mods/spear-backport-neoforge-1.8.1-1.21.1.jar",
         "sha256": "10dddc3060b15b2e5fdb7a068cb6b16b7e3a054573fc04f41722505af3438002",
         "size": 427083,
@@ -2729,12 +2405,6 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/a7fc434de8-54852c9d395b4dc8-toofast-1.21.0-0.4.3.6.jar"
       },
       {
-        "path": "mods/touch_n_motion_neoforge_1.21.1_1.0.5.jar",
-        "sha256": "c17d3b7827e4c1f581d890c42dcef73901a17994006ce946908abe27ba3313b9",
-        "size": 1115913,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/a682b49725-c17d3b7827e4c1f5-touch_n_motion_neoforge_1.21.1_1.0.5.jar"
-      },
-      {
         "path": "mods/trade-cycling-neoforge-1.21.1-1.0.23.jar",
         "sha256": "c2a407326ccfeaa06f1f6424a48e1bca391754edc77dc76a0ba2c8ace5158c93",
         "size": 86678,
@@ -2753,18 +2423,6 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/fbaa50bd6d-411e811a6a53a63c-txnilib-neoforge-1.0.24-1.21.1.jar"
       },
       {
-        "path": "mods/UsefulSlime-neoforge-1.21-1.12.1.jar",
-        "sha256": "c853d3372c4a6a9f3cfb79940efb63c833b1bdd087f56530a82824bd6b01ad06",
-        "size": 609239,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/35f6e6e6e3-c853d3372c4a6a9f-UsefulSlime-neoforge-1.21-1.12.1.jar"
-      },
-      {
-        "path": "mods/villageevenings-neoforge-1.21.1-0.1.0.jar",
-        "sha256": "0e8bc437b73a68379d6722ca983577d1aea355c87efccc6b9dff3ba8132c6caa",
-        "size": 162802,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/c81ef95429-0e8bc437b73a6837-villageevenings-neoforge-1.21.1-0.1.0.jar"
-      },
-      {
         "path": "mods/visuality-forge-3.0.0.jar",
         "sha256": "d9d25b3d89d24034ba8dd0d0d4d8c6e596728427f02b8248a6e429d6e585b579",
         "size": 132898,
@@ -2777,34 +2435,10 @@
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/e97ccf864e-63116a4d21bd5722-voicechat-neoforge-1.21.1-2.6.22.jar"
       },
       {
-        "path": "mods/watermedia-3.0.4.jar",
-        "sha256": "1dc4a334d421792baaf56eff7fac4e0f999bbd702be5a41ab8a0ab48b747680f",
-        "size": 3481766,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/6e75ee086b-1dc4a334d421792b-watermedia-3.0.4.jar"
-      },
-      {
-        "path": "mods/watermedia_binaries-3.0.4.jar",
-        "sha256": "f25d3f4021489e49bbd3adc949afcca429f5d1e236834328166fabf75db3c2e3",
-        "size": 152516392,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/ea0214a9f8-f25d3f4021489e49-watermedia_binaries-3.0.4.jar"
-      },
-      {
-        "path": "mods/watut-neoforge-1.21.0-1.2.7.jar",
-        "sha256": "b1aac4b9832e16439ee86f27814f7b6a42f2f6bea0ea6949dfffffcd0599d88c",
-        "size": 432269,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/4e6472a593-b1aac4b9832e1643-watut-neoforge-1.21.0-1.2.7.jar"
-      },
-      {
         "path": "mods/weatherglass-0.6.2-1.21.1-neoforge.jar",
         "sha256": "8f6e2d94f55faf7ae29483454a1743ad977a71c46834626a89498d0c71f4d5e8",
         "size": 616874,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/5d5c59ffb0-8f6e2d94f55faf7a-weatherglass-0.6.2-1.21.1-neoforge.jar"
-      },
-      {
-        "path": "mods/whats-that-slot-neoforge-1.3.6+1.21.jar",
-        "sha256": "ee6d924f063ade63c1af564f7cf70562dd4d66eab50fd44a22b44146031d6ce9",
-        "size": 72357,
-        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-banealandn-partes/384ef83097-ee6d924f063ade63-whats-that-slot-neoforge-1.3.6_1.21.jar"
       },
       {
         "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
