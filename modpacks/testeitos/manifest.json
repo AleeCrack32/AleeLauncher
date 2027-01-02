@@ -1,14 +1,14 @@
 {
-  "pack_version": "1.0.0+3af0abf56360",
+  "pack_version": "1.0.0+f3ed1b97c69d",
   "minecraft_version": "1.21.1",
   "loader": "neoforge",
   "loader_version": "21.1.269",
   "pack_format": "parts",
   "files": "Este modpack necesita AleeLauncher 2.9.0 o más nuevo.",
   "parts": {
-    "sha256": "3af0abf56360907340610c95079ef3d9a87a3dd11a2b85131c198729598c5936",
-    "file_count": 112,
-    "mod_count": 19,
+    "sha256": "f3ed1b97c69d636ce4626bba620b2c44505506997564cbd7017826780786e793",
+    "file_count": 113,
+    "mod_count": 20,
     "files": [
       {
         "path": "config/fancymenu/assets/ale_carga.fma",
@@ -111,6 +111,12 @@
         "sha256": "142ffefe15bae72624a36498fa6b981a46c8c8fdbd9b69afffdcc5ac537fe462",
         "size": 28135217,
         "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/9e24f825ca-142ffefe15bae726-minevegas-casino-neoforge-1.21.1-1.1.4.jar"
+      },
+      {
+        "path": "mods/reforgedplaymod-1.21.1-0.3.jar",
+        "sha256": "608481672d6afbd0926427e58dcbfb1c66421d9364aa00e67696bcdc9c5f5cc0",
+        "size": 17406874,
+        "url": "https://github.com/AleeCrack32/AleeLauncher/releases/download/alepack-testeitos-partes/1e9942e1ba-608481672d6afbd0-reforgedplaymod-1.21.1-0.3.jar"
       },
       {
         "path": "mods/Searchables-neoforge-1.21.1-1.0.2.jar",
